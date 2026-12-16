@@ -2,13 +2,14 @@
   "name": "Gluten64 Library",
   "games": [
     {
-      "id": "Greenwood Park",
+      "id": "greenwood-park",
       "name": "GREENWOOD PARK",
-      "repo": "gluten484-blip/greenwoodpark",
-      "source": "release",
-      "asset": "https://gluten64.itch.io/greenwood-park/purchase",
+      "url": "https://drive.google.com/file/d/1z_g7ZGY_hSkBvRsOuSBOcewJF2ExqlrU/view?usp=sharing",
+      "version": "1.0",
+      "cover": "gp1.png",
       "year": 2026,
-      "tags": ["Interactive Fiction", "3D"]
+      "tags": ["Interactive Fiction", "3D"],
+      "description": "The game tells a short, terrifying story about a girl named Naomi Kurovelle."
     }
   ]
 }
