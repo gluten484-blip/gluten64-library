@@ -2,13 +2,13 @@
   "name": "Gluten64 Library",
   "games": [
     {
-      "id": "sky-runners",
-      "name": "Sky Runners",
-      "repo": "gluten484-blip/sky-runners",
+      "id": "Greenwood Park",
+      "name": "GREENWOOD PARK",
+      "repo": "gluten484-blip/greenwoodpark",
       "source": "release",
-      "asset": "*.zip",
-      "year": 2024,
-      "tags": ["аркада", "2D"]
+      "asset": "https://gluten64.itch.io/greenwood-park/purchase",
+      "year": 2026,
+      "tags": ["Interactive Fiction", "3D"]
     }
   ]
 }
