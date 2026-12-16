@@ -1,0 +1,14 @@
+{
+  "name": "Gluten64 Library",
+  "games": [
+    {
+      "id": "sky-runners",
+      "name": "Sky Runners",
+      "repo": "gluten484-blip/sky-runners",
+      "source": "release",
+      "asset": "*.zip",
+      "year": 2024,
+      "tags": ["аркада", "2D"]
+    }
+  ]
+}
