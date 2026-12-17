@@ -1,0 +1,36 @@
+{
+  "albums": [
+    {
+      "id": "Greenwood Park OST",
+      "title": "Greenwood Park OST",
+      "artist": "GluTen64",
+      "description": "Original Soundtrack - Greenwood Park (songs by GluTen64)",
+      "cover_url": "https://f4.bcbits.com/img/a64173189_1x1_700.avif",
+      "bandcamp_url": "https://gluten64.bandcamp.com/album/original-soundtrack-greenwood-park-songs-by-gluten64"
+    },
+    {
+      "id": "ANGEL DUST OST",
+      "title": "ANGEL DUST OST",
+      "artist": "GluTen64",
+      "description": "Original Soundtrack - ANGEL DUST",
+      "cover_url": "https://f4.bcbits.com/img/a3368554594_1x1_700.avif",
+      "bandcamp_url": "https://gluten64.bandcamp.com/album/angel-dust-ost"
+    },
+    {
+      "id": "repentance-ii",
+      "title": "repentance II",
+      "artist": "GluTen64",
+      "description": "---",
+      "cover_url": "https://f4.bcbits.com/img/a1758525291_1x1_700.avif",
+      "bandcamp_url": "https://gluten64.bandcamp.com/album/repentance-ii"
+    },
+    {
+      "id": "repentance-i",
+      "title": "repentance I",
+      "artist": "GluTen64",
+      "description": "---",
+      "cover_url": "https://f4.bcbits.com/img/a2900920495_7.jpg",
+      "bandcamp_url": "https://f4.bcbits.com/img/a2900920495_1x1_700.avif"
+    }
+  ]
+}
