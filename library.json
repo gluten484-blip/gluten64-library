@@ -5,7 +5,7 @@
       "id": "greenwood-park",
       "name": "GREENWOOD PARK",
       "url": "https://drive.google.com/file/d/1z_g7ZGY_hSkBvRsOuSBOcewJF2ExqlrU/view?usp=sharing",
-      "version": "1.1",
+      "version": "1.0",
       "cover_url": "https://plain-eeur-prod-public.komododecks.com/202612/17/B3DEWv75nCsBY5ApdyXl/image.png",
       "icon_url": "https://example.com/greenwood-park-icon.png",
       "screenshots_urls": [
@@ -14,11 +14,24 @@
         "https://img.itch.zone/aW1hZ2UvNTMyODg2NS8zMjAyODc0MC5wbmc=/original/0X3wr0.png"
       ],
       "year": 2026,
-      "tags": [
-        "Interactive Fiction",
-        "3D"
-      ],
+      "tags": ["Interactive Fiction", "3D"],
       "description": "The game tells a short, terrifying story about a girl named Naomi Kurovelle."
+    },
+    {
+      "id": "angel-dust",
+      "name": "ANGEL DUST",
+      "url": "https://drive.google.com/file/d/1PC9iHnWQCpvApXAhMCchqKdEyUWxvm3v/view?usp=sharing",
+      "version": null,
+      "cover_url": "https://tools.kommodo.ai/d7e067f0-1e21-42f2-80ec-8beb5549d1c6",
+      "icon_url": null,
+      "screenshots_urls": [
+        "https://img.itch.zone/aW1hZ2UvNTI4MDQwOS8zMTY4NTAzNS5wbmc=/original/mX9ms4.png",
+        "https://img.itch.zone/aW1hZ2UvNTI4MDQwOS8zMTY4NTAzMi5wbmc=/original/0BXqYy.png",
+        "https://img.itch.zone/aW1hZ2UvNTI4MDQwOS8zMTY4NTAzNi5wbmc=/original/L1gtIe.png"
+      ],
+      "year": null,
+      "tags": [],
+      "description": "I AM TIRED OF THIS WORLD | ANGEL DUST WILL HELP ME\n\ntry to breathe in a miracle and experience another world"
     }
   ]
 }
