@@ -1,0 +1,16 @@
+{
+  "news": [
+    {
+      "id": "launcher-update",
+      "title": "Launcher update",
+      "date": "2026-12-17",
+      "description": "Here is the latest news from Gluten64.",
+      "image_url": "https://example.com/news/launcher-update.png"
+    },
+    {
+      "title": "A new game is coming",
+      "date": "2026-12-10",
+      "description": "This post has no image."
+    }
+  ]
+}

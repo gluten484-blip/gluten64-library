@@ -1,0 +1,12 @@
+{
+  "albums": [
+    {
+      "id": "first-album",
+      "title": "First Album",
+      "artist": "Artist name",
+      "description": "A short description of the album.",
+      "cover_url": "https://example.com/music/first-album.png",
+      "bandcamp_url": "https://artist.bandcamp.com/album/first-album"
+    }
+  ]
+}
