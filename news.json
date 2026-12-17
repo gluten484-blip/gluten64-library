@@ -1,16 +1,11 @@
 {
   "news": [
     {
-      "id": "launcher-update",
-      "title": "Launcher update",
+      "id": "1",
+      "title": "Hi :)",
       "date": "2026-12-17",
       "description": "Here is the latest news from Gluten64.",
-      "image_url": "https://example.com/news/launcher-update.png"
-    },
-    {
-      "title": "A new game is coming",
-      "date": "2026-12-10",
-      "description": "This post has no image."
+      "image_url": "https://plain-eeur-prod-public.komododecks.com/202612/17/WR1hE959nLGYHUWPYb2K/image.png"
     }
   ]
 }
