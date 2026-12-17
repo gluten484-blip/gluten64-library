@@ -1,12 +1,20 @@
 {
   "albums": [
     {
-      "id": "first-album",
-      "title": "First Album",
-      "artist": "Artist name",
-      "description": "A short description of the album.",
-      "cover_url": "https://example.com/music/first-album.png",
-      "bandcamp_url": "https://artist.bandcamp.com/album/first-album"
+      "id": "repentance-i",
+      "title": "repentance I",
+      "artist": "GluTen64",
+      "description": "---",
+      "cover_url": "https://f4.bcbits.com/img/a2900920495_7.jpg",
+      "bandcamp_url": "https://gluten64.bandcamp.com/album/repentance-i"
+    },
+    {
+      "id": "repentance-ii",
+      "title": "repentance II",
+      "artist": "GluTen64",
+      "description": "---",
+      "cover_url": "https://f4.bcbits.com/img/a1758525291_1x1_700.avif",
+      "bandcamp_url": "https://gluten64.bandcamp.com/album/repentance-ii"
     }
   ]
 }
