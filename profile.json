@@ -1,8 +1,8 @@
 {
   "_comment": "GL64 launcher config. Every URL is a plain string: no [text](url), no brackets, no spaces around it.",
   "update": {
-    "version": "0.6.0",
-    "page": "https://gluten64.neocities.org/gl64"
+    "version": "0.6.1",
+    "page": "https://gluten64.neocities.org/"
   },
 
   "brand": {
