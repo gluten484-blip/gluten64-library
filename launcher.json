@@ -1,7 +1,4 @@
 {
-  "version": "1.8.0",
-  "windows": {
-    "url": "https://github.com/gluten484-blip/gluten64-library/raw/refs/heads/main/Gluten64.exe",
-    "sha256": "723ECF831E45987C01C2602B2E633DD63F9168557CDED391843B604AAD8E8774"
-  }
+  "version": "2.1.0",
+  "page": "https://example.com/gluten64"
 }
