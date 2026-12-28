@@ -19,7 +19,7 @@
   "favorites": [
     { "label": "engine", "value": "Unity" },
     { "label": "language", "value": "C# / TypeScript" },
-    { "label": "style", "value": "PS1, retro, horror" },
+    { "label": "style", "value": "lowpoly, retro, horror, experimental" },
     { "label": "software", "value": "FL Studio" },
     { "label": "projects", "value": "games & experiments" },
     { "label": "website", "value": "old internet" }
