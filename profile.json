@@ -8,7 +8,7 @@
 
   "profile": {
     "avatar_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Rotating_earth_%28large%29.gif?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
-    "description": "GluTen64 is an independent game developer creating games, music, experiments and other digital things.\n\nThis text is on the home page and on the about page. Paragraphs are split by an empty line.",
+    "description": "GluTen64 is an independent game developer creating games, music, experiments and other digital things.\n\nSometimes i cant even finish a small project. But im trying to fix that.",
     "working_on": "SAW SEIZURE"
   },
 
@@ -33,20 +33,19 @@
       "image_url": "https://gluten64.neocities.org/88x31/StabyourselfBut.png"
     },
     {
-      "label": "YOUTUBE",
-      "url": "https://www.youtube.com/",
-      "image_url": "https://raw.githubusercontent.com/gluten484-blip/gluten64-library/main/buttons/youtube.png"
-    },
-    { "label": "NEOCITIES", "url": "https://neocities.org/" }
+      "label": "Hikerrock",
+      "url": "https://hike2006.bandcamp.com/album/revelation-00",
+      "image_url": "https://gluten64.neocities.org/88x31/hikerrockGif.gif"
+    }
   ],
 
   "favorite_projects": [
-    { "label": "G64", "url": "https://gluten64.neocities.org/g64review" },
-    { "label": "NG", "url": "https://ogneniyevolki.newgrounds.com/" },
+    { "label": "G64 REVIEW", "url": "https://gluten64.neocities.org/g64review": "image_url": "https://gluten64.neocities.org/88x31/G64.png" },
+    { "label": "SAM TTS", "url": "https://tetyys.com/SAPI4/": "image_url": "https://rossumur.github.io/SAM2600/img/hello.jpg" },
     {
-      "label": "YT",
-      "url": "https://www.youtube.com/",
-      "image_url": "https://raw.githubusercontent.com/gluten484-blip/gluten64-library/main/mini/yt.png"
+      "label": "EnBeat",
+      "url": "https://chasyxx.github.io/EnBeat_NEW/",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyUn_rsGH1YEOOJjdNOGGiOVySdhLnYlzBYLLbym52bB5shuaGxq27_5I&s=10"
     }
   ],
 
