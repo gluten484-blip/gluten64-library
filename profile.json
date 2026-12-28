@@ -1,5 +1,9 @@
 {
-  "_comment": "",
+  "_comment": "GL64 launcher config. Every URL is a plain string: no [text](url), no brackets, no spaces around it.",
+  "update": {
+    "version": "0.6.0",
+    "page": "https://gluten64.neocities.org/gl64"
+  },
 
   "brand": {
     "script": "Stupid Fucking Launcher",
@@ -7,7 +11,7 @@
   },
 
   "profile": {
-    "avatar_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Rotating_earth_%28large%29.gif?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
+    "avatar_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Rotating_earth_%28large%29.gif",
     "description": "GluTen64 is an independent game developer creating games, music, experiments and other digital things.\n\nSometimes i cant even finish a small project. But im trying to fix that.",
     "working_on": "SAW SEIZURE"
   },
@@ -40,8 +44,16 @@
   ],
 
   "favorite_projects": [
-    { "label": "G64 REVIEW", "url": "https://gluten64.neocities.org/g64review": "image_url": "https://gluten64.neocities.org/88x31/G64.png" },
-    { "label": "SAM TTS", "url": "https://tetyys.com/SAPI4/": "image_url": "https://rossumur.github.io/SAM2600/img/hello.jpg" },
+    {
+      "label": "G64 REVIEW",
+      "url": "https://gluten64.neocities.org/g64review",
+      "image_url": "https://gluten64.neocities.org/88x31/G64.png"
+    },
+    {
+      "label": "SAM TTS",
+      "url": "https://tetyys.com/SAPI4/",
+      "image_url": "https://rossumur.github.io/SAM2600/img/hello.jpg"
+    },
     {
       "label": "EnBeat",
       "url": "https://chasyxx.github.io/EnBeat_NEW/",
@@ -58,7 +70,7 @@
     {
       "title": "YouTube",
       "subtitle": "videos & devlogs",
-      "url": "https://www.youtube.com/GluTen64"
+      "url": "https://www.youtube.com/@GluTen64"
     },
     {
       "title": "Newgrounds",
@@ -67,4 +79,3 @@
     }
   ]
 }
-
