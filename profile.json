@@ -1,0 +1,71 @@
+{
+  "_comment": "",
+
+  "brand": {
+    "script": "Stupid Fucking Launcher",
+    "address": "gluten64.neocities.org"
+  },
+
+  "profile": {
+    "avatar_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Rotating_earth_%28large%29.gif?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original",
+    "description": "GluTen64 is an independent game developer creating games, music, experiments and other digital things.\n\nThis text is on the home page and on the about page. Paragraphs are split by an empty line.",
+    "working_on": "SAW SEIZURE"
+  },
+
+  "favorites": [
+    { "label": "engine", "value": "Unity" },
+    { "label": "language", "value": "C# / TypeScript" },
+    { "label": "style", "value": "PS1, retro, horror" },
+    { "label": "software", "value": "FL Studio" },
+    { "label": "projects", "value": "games & experiments" },
+    { "label": "website", "value": "old internet" }
+  ],
+
+  "buttons": [
+    {
+      "label": "O Y A M A N E K O",
+      "url": "https://wineplume.neocities.org/",
+      "image_url": "https://gluten64.neocities.org/88x31/nu_button2.gif"
+    },
+    {
+      "label": "Stabyourself net",
+      "url": "https://stabyourself.net/",
+      "image_url": "https://gluten64.neocities.org/88x31/StabyourselfBut.png"
+    },
+    {
+      "label": "YOUTUBE",
+      "url": "https://www.youtube.com/",
+      "image_url": "https://raw.githubusercontent.com/gluten484-blip/gluten64-library/main/buttons/youtube.png"
+    },
+    { "label": "NEOCITIES", "url": "https://neocities.org/" }
+  ],
+
+  "favorite_projects": [
+    { "label": "G64", "url": "https://gluten64.neocities.org/g64review" },
+    { "label": "NG", "url": "https://ogneniyevolki.newgrounds.com/" },
+    {
+      "label": "YT",
+      "url": "https://www.youtube.com/",
+      "image_url": "https://raw.githubusercontent.com/gluten484-blip/gluten64-library/main/mini/yt.png"
+    }
+  ],
+
+  "links": [
+    {
+      "title": "Website",
+      "subtitle": "my personal website",
+      "url": "https://gluten64.neocities.org/"
+    },
+    {
+      "title": "YouTube",
+      "subtitle": "videos & devlogs",
+      "url": "https://www.youtube.com/GluTen64"
+    },
+    {
+      "title": "Newgrounds",
+      "subtitle": "games & art",
+      "url": "https://ogneniyevolki.newgrounds.com/"
+    }
+  ]
+}
+
