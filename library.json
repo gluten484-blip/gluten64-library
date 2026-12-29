@@ -70,4 +70,51 @@
     },
     {
       "id": "kipuhead",
-      "name": "KIPU - HEAD
+      "name": "KIPU - HEAD",
+      "url": "https://drive.google.com/file/d/13wojTegMpjz8N23fSn01Nxo4qlqrP3no/view?usp=sharing",
+      "version": "1.0",
+      "cover_url": "https://img.itch.zone/aW1nLzI4MTY4NzIwLnBuZw==/315x250%23c/%2B8O0bD.png",
+      "icon_url": "https://plain-eeur-prod-public.komododecks.com/202612/21/vPmZZOFljF68CYi8Hkba/image.webp",
+      "screenshots_urls": [
+        "https://img.itch.zone/aW1hZ2UvNDcyNTcxMi8yODE2ODcyOC5wbmc=/original/otGtwg.png",
+        "https://img.itch.zone/aW1hZ2UvNDcyNTcxMi8yODE2ODcyNy5wbmc=/original/RjW1NY.png",
+        "https://img.itch.zone/aW1hZ2UvNDcyNTcxMi8yODE2ODcyNi5wbmc=/original/GWK6n9.png"
+      ],
+      "year": 2026,
+      "tags": ["Action", "3D"],
+      "description": "YOU WERE JUST CLEANING AND ENDED UP WHERE YOU SHOULDN'T HAVE /// KIPU - HEAD IS NOT YOUR INVENTION /// IT IS UNKNOWN /// BOTH TO YOU AND TO THOSE ABOVE."
+    },
+    {
+      "id": "sector-b2",
+      "name": "SECTOR B2",
+      "url": "https://drive.google.com/file/d/1uzwLsCHO27W3tyvDSQc1P-54rKT2SjfG/view?usp=sharing",
+      "version": "1.0",
+      "cover_url": "https://img.itch.zone/aW1nLzI3ODAxMDM3LnBuZw==/315x250%23c/mDRL%2FZ.png",
+      "icon_url": "https://plain-eeur-prod-public.komododecks.com/202612/21/sOutVOxKpvnz0CqFTiHB/image.png",
+      "screenshots_urls": [
+        "https://img.itch.zone/aW1hZ2UvNDY2NTI1MS8yNzgwMTEzNy5wbmc=/original/JOyf86.png",
+        "https://img.itch.zone/aW1hZ2UvNDY2NTI1MS8yNzgwMTEzNi5wbmc=/original/ZEws6E.png",
+        "https://img.itch.zone/aW1hZ2UvNDY2NTI1MS8yNzgwMTEzOC5wbmc=/original/D7SA5C.png"
+      ],
+      "year": 2026,
+      "tags": ["Action", "3D"],
+      "description": "Work becomes a lot more fun when nature throws challenges your way - and not just rain. /// Game designed to provide at least 2 minutes of gameplay, made for a game jam."
+    },
+    {
+      "id": "energomash",
+      "name": "ENERGOMASH",
+      "url": "https://drive.google.com/file/d/1VF2r64xOmm4txgA9QhkHziiWZf_KOHIG/view?usp=sharing",
+      "version": "1.0",
+      "cover_url": "https://img.itch.zone/aW1nLzI2NDA4NzUxLnBuZw==/315x250%23c/HG0Hxx.png",
+      "icon_url": "https://img.itch.zone/aW1nLzI2MzkwNjI5LnBuZw==/original/akNjuA.png",
+      "screenshots_urls": [
+        "https://img.itch.zone/aW1hZ2UvNDQyOTAwOS8yNjQwODc2MC5wbmc=/original/qfTb62.png",
+        "https://img.itch.zone/aW1hZ2UvNDQyOTAwOS8yNjQwODc2Ni5wbmc=/original/PBTMnk.png",
+        "https://img.itch.zone/aW1hZ2UvNDQyOTAwOS8yNjQwODc2MS5wbmc=/original/WfePIr.png"
+      ],
+      "year": 2026,
+      "tags": ["Shooter", "3D"],
+      "description": "Congratulations on April Fools! /// An Energomash worker invents a genius thing. /// All the Energomash workers find out about it, even the factory director. EVERYONE WANTS TO KILL YOU SO THERE ARE NO PROBLEMS, BUT THE FACTORY DIRECTOR SAVES YOU. /// At the end of your path, the workers will show you their invention and try to kill you."
+    }
+  ]
+}
