@@ -45,6 +45,31 @@
       "label": "Internet Acrhive",
       "url": "https://archive.org/",
       "image_url": "https://88x31.nl/gifs/internetarchive.gif"
+    },
+    {
+      "label": "WinRaR",
+      "url": "https://www.win-rar.com/start.html?&L=4",
+      "image_url": "https://cyber.dabamos.de/88x31/rar_whit_move.gif"
+    },
+    {
+      "label": "Notepad ++",
+      "url": "https://notepad-plus-plus.org/",
+      "image_url": "https://cyber.dabamos.de/88x31/notepadpp3.gif"
+    },
+    {
+      "label": "My Spotify",
+      "url": "https://open.spotify.com/artist/3SPyh9l6enWe2o9f1KZbsq",
+      "image_url": "https://88x31.nl/gifs/spotify.gif"
+    },
+    {
+      "label": "Windows 96",
+      "url": "https://windows96.net/",
+      "image_url": "https://88x31.nl/gifs/w96_button.gif"
+    },
+    {
+      "label": "OpenMPT",
+      "url": "https://openmpt.org/",
+      "image_url": "https://cyber.dabamos.de/88x31/openmpt.gif"
     }
   ],
 
