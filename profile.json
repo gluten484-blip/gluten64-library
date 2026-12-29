@@ -40,6 +40,11 @@
       "label": "Hikerrock",
       "url": "https://hike2006.bandcamp.com/album/revelation-00",
       "image_url": "https://gluten64.neocities.org/88x31/hikerrockGif.gif"
+    },
+    {
+      "label": "Internet Acrhive",
+      "url": "https://archive.org/",
+      "image_url": "https://88x31.nl/gifs/internetarchive.gif"
     }
   ],
 
@@ -58,6 +63,11 @@
       "label": "EnBeat",
       "url": "https://chasyxx.github.io/EnBeat_NEW/",
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyUn_rsGH1YEOOJjdNOGGiOVySdhLnYlzBYLLbym52bB5shuaGxq27_5I&s=10"
+    },
+    {
+      "label": "Internet Archive",
+      "url": "https://archive.org/",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Internet_Archive_logo_and_wordmark.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
     }
   ],
 
