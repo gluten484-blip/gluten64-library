@@ -1,10 +1,16 @@
 {
   "news": [
     {
+      "id": "3",
+      "title": "2026 recap",
+      "date": "2026-12-31",
+      "description": "i will remember 2026 for a long time because i:\n\nGAMES\n- released Energomash, an April Fools' game\n- joined a random game jam and released Sector B2 (June 11). it took 31st place out of 46 😢\n- released KIPU - HEAD (June 29). it came out ahead of schedule, and by August there were already video reviews of it\n- released I.T.M (August 23)\n- released ANGEL DUST (November 2) for a risky game jam\n- released Greenwood Park (November 9), with a full ARG leading up to it and a Halloween trailer\n- released UnFold House, a collab game where i met Talit35, ArkPon and Olqqqa\n- announced Cotard Project\n- started developing SAW SEIZURE\n- tried to make a game about the people and places around me\n- hid my game 64 BIT\n- celebrated 3 years of working in Unity\n\nMUSIC\n- released 57 tracks on Newgrounds\n- released the album \"repentance II\"\n- released the original soundtracks for KIPU - HEAD / I.T.M / ANGEL DUST / GREENWOOD PARK (only my part)\n- released the track Curse Picture on streaming platforms as part of the INTERLUDE album\n- taught an FL Studio lesson (December 25)\n\nSITES, APPS AND VIDEOS\n- redesigned my website 3 times\n- made a website where you can rate any game\n- been developing my own launcher\n- made my own crappy music player in spring (i hid it)\n- posted 21 videos on my YouTube\n- started a second YouTube channel (kind of an archive)\n- did my first stream as gluten64 (February 5)\n\nLIFE\n- joined the oknogmdv community\n- gave an interview\n- rewatched the Saw franchise\n- rewatched Breaking Bad\n- played GTA 6\n- wandered through the fields\n- found my old toys from McDonald's from 2016-2017\n- hid the traces of my past\n- fought mortal kombat with Rostelecom internet\n\nthat was 2026. maybe i missed something, but i think that's all the main stuff.\n\nanyway yeah, thank you all, i didn't expect 2026 to be this eventful. hope 2027 will be even cooler!!!!!!!!!!!!////////"
+    },
+    {
       "id": "2",
       "title": "Update 0.6.1",
       "date": "2026-12-28",
-      "description": "FULL REDISIGN //// i thought it was time to switch from python to rust. yeah, im just like that"      
+      "description": "FULL REDISIGN //// i thought it was time to switch from python to rust. yeah, im just like that"
     },
     {
       "id": "1",
